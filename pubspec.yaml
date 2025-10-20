@@ -1,0 +1,16 @@
+name: bora_trocar
+version: 1.0.0+1
+description: Aplicativo Bora Trocar! para troca e doacao de alimentos.
+publish_to: 'none'
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  provider: ^6.0.5
+  url_launcher: ^6.1.10
+
+flutter:
+  uses-material-design: true
